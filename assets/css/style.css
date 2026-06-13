@@ -1,0 +1,11 @@
+body{background:#0a0f1e;color:#e0e0e0;font-family:'Segoe UI';}
+.login-page{background:linear-gradient(135deg,#0a0f1e,#1a1f2e);height:100vh;display:flex;align-items:center;justify-content:center;}
+.login-box{background:rgba(0,0,0,0.8);padding:40px;border-radius:15px;text-align:center;box-shadow:0 0 20px #00aaff;width:350px;}
+.login-box input{background:#2d2d3f;border:none;color:white;}
+.btn-primary{background:#00aaff;border:none;}
+.sidebar{background:#111827;width:250px;position:fixed;height:100%;padding-top:20px;}
+.sidebar a{color:#ccc;padding:15px;display:block;text-decoration:none;}
+.sidebar a:hover{background:#1f2937;color:#00aaff;}
+.main-content{margin-left:250px;padding:20px;}
+.card{background:#1e293b;border-radius:10px;margin-bottom:20px;padding:15px;}
+.table{color:#e0e0e0;}
